@@ -16,9 +16,7 @@ d'initiation à la cryptographie, de manière ponctuelle, à :
 | Séance | Supports |
 | :-- | :-- |
 | Jour 1 — Le chiffrement à clé secrète (CM, TD et corrigé, TP) | [archive (ZIP)](/assets/cours/jour1-cle-secrete.zip) |
-| CM 2 — Cryptographie à clé publique : RSA et logarithme discret | [slides (PDF)](/assets/cours/cm-jour2-cle-publique.pdf) |
-| TD 2 — Cryptographie à clé publique | [énoncé (PDF)](/assets/cours/td-jour2-cle-publique.pdf) |
-| TP 2 — Python : le théorème des restes chinois | [énoncé (PDF)](/assets/cours/tp-jour2-restes-chinois.pdf) · [fichiers (ZIP)](/assets/cours/tp-jour2-restes-chinois-fichiers.zip) |
+| Jour 2 — La cryptographie à clé publique (CM, TD, TP) | [archive (ZIP)](/assets/cours/jour2-cle-publique.zip) |
 | TP 3 — Python : le cryptosystème de McEliece | [énoncé (PDF)](/assets/cours/tp-jour3-mceliece.pdf) · [fichiers (ZIP)](/assets/cours/tp-jour3-mceliece-fichiers.zip) |
 
 <!-- TODO : liste des exposés, par exemple :
