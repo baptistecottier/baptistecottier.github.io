@@ -17,6 +17,7 @@ d'initiation à la cryptographie, de manière ponctuelle, à :
 | :-- | :-- |
 | Jour 1 — Le chiffrement à clé secrète (CM, TD et corrigé, TP) | [archive (ZIP)](/assets/cours/jour1-cle-secrete.zip) |
 | Jour 2 — La cryptographie à clé publique (CM, TD, TP) | [archive (ZIP)](/assets/cours/jour2-cle-publique.zip) |
+| TD 3 — Cryptographie post-quantique et partage de secret | [énoncé (PDF)](/assets/cours/td-jour3-post-quantique.pdf) |
 | TP 3 — Python : le cryptosystème de McEliece | [énoncé (PDF)](/assets/cours/tp-jour3-mceliece.pdf) · [fichiers (ZIP)](/assets/cours/tp-jour3-mceliece-fichiers.zip) |
 
 <!-- TODO : liste des exposés, par exemple :
