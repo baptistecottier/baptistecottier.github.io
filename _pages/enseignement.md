@@ -19,6 +19,7 @@ d'initiation à la cryptographie, de manière ponctuelle, à :
 | CM 2 — Cryptographie à clé publique : RSA et logarithme discret | [slides (PDF)](/assets/cours/cm-jour2-cle-publique.pdf) |
 | TD 2 — Cryptographie à clé publique | [énoncé (PDF)](/assets/cours/td-jour2-cle-publique.pdf) |
 | TP 2 — Python : le théorème des restes chinois | [énoncé (PDF)](/assets/cours/tp-jour2-restes-chinois.pdf) · [fichiers (ZIP)](/assets/cours/tp-jour2-restes-chinois-fichiers.zip) |
+| TP 3 — Python : le cryptosystème de McEliece | [énoncé (PDF)](/assets/cours/tp-jour3-mceliece.pdf) · [fichiers (ZIP)](/assets/cours/tp-jour3-mceliece-fichiers.zip) |
 
 <!-- TODO : liste des exposés, par exemple :
 - *Security Analysis of Improved EDHOC Protocol* — FPS 2022, Ottawa, décembre 2022. [[slides]](/assets/files/...)
